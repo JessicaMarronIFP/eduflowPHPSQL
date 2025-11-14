@@ -1,0 +1,408 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* CSS LOGIN */
+.content {
+ 
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+}
+
+.contenedor_form {
+  position: relative;
+  width: 400px;
+  text-align: center;
+}
+
+.logo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.logo-negrita {
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.logo-cursiva {
+  font-family: "Brush Script MT", cursive;
+  font-size: 26px;
+}
+
+.boton-superior {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ddd;
+  padding: 6px 12px;
+  border-radius: 2px;
+  font-size: 14px;
+}
+
+.acceso {
+  margin-top: 120px;
+}
+
+.acceso h2 {
+  letter-spacing: 4px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+/* Inicio CSS DASHBOARD */
+.logoEdu{
+    position: relative;
+    font-size: 24px; 
+}
+.logoEdu >.logo-negrita {
+  font-weight: bold;
+  font-size: 38px;
+}
+
+.logoEdu >.logo-negrita.logo-cursiva {
+  font-family: "Brush Script MT", cursive;
+  font-size: 36px;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #ff6347; /* Color al pasar el ratón por encima */
+}
+.mensajeUser{
+    margin-top: 10px;
+}
+.headerEdu {
+ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #2d3436;
+    color: white;
+}
+.section_admin{
+    display: flex;
+    width: 100%;
+    height: 40vh;
+    justify-content: center;
+    align-items: center;
+}
+.section_admin a {
+  
+  margin-left: 30px;
+  padding: 17px 40px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: #dfe6e9;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+.section_admin a:hover {
+  letter-spacing: 3px;
+  background-color: #2d3436;
+  color: hsl(0, 0%, 100%);
+  box-shadow: #2d3436 0px 7px 29px 0px;
+}
+
+.section_admin a:active {
+  letter-spacing: 3px;
+  background-color:#2d3436;
+  color: hsl(0, 0%, 100%);
+  box-shadow:#2d3436 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+
+/* Fin CSS DASHBOARD */
+.campo {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.campo label {
+  width: 90px;
+  text-align: right;
+  margin-right: 10px;
+}
+
+.campo input {
+  border: 1px solid #000;
+  padding: 5px;
+  width: 200px;
+}
+
+.campo-boton {
+  margin-top: 20px;
+}
+
+.campo-boton button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 30px;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.campo-boton button:hover {
+  background: #2d3436;
+}
+.pie {
+    background-color: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.pie h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.pie p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.pie a {
+    color: #ff6347;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.pie a:hover {
+    color: #ffffff; /* Cambia a blanco al pasar el ratón */
+}
+
+.legal {
+    margin-top: 20px;
+    font-size: 14px;
+}
+.grid_estudiante{
+  margin-top: 20px;
+  display: grid;
+  width: 98%;
+  padding: 1%;
+  grid-template-columns: repeat(3, calc(95% / 3));
+  column-gap:2.5%;
+  row-gap: 20px;
+}
+
+.section_estudiante{
+  width: calc(100% - 20px);
+  border:1px solid #F26671;
+  border-radius: 5px;
+  padding:10px;
+  background-color: #dfe6e9;
+  font-family: sans-serif;
+  
+}
+.estudiante_tarea{
+  background-color: #b2bec3;
+  margin-left:20px;
+  margin-top: 10px;
+  padding: 1em;
+  border-radius: 5px;
+}
+.estudiante_tarea button{
+  align-items: center;
+  background-clip: padding-box;
+  background-color: #fa6400;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.estudiante_tarea button:hover,
+.estudiante_tarea button:focus {
+  background-color: #fb8332;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+}
+.gtareas {
+  align-items: center;
+  background-clip: padding-box;
+  background-color: #2d3436;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.gtareas:hover  {
+  background-color: #fb8332;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+}
+
+.gtareas:hover {
+  transform: translateY(-1px);
+}
+
+.gtareas:active {
+  background-color: #2d3436;
+  box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
+  transform: translateY(0);
+}
+
+.gcalendario {
+  align-items: center;
+  background-clip: padding-box;
+  background-color: #fa6400;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.gcalendario:hover {
+  background-color: #2d3436;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+}
+
+.gcalendario:hover {
+  transform: translateY(-1px);
+}
+
+.gcalendario:active {
+  background-color: #c85000;
+  box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
+  transform: translateY(0);
+}
+
+
+/* FULL-BLEED del footer aunque esté dentro de un contenedor centrado */
+.pie{
+  /* que no herede ningún max-width del wrapper */
+  max-width: none;
+  /* ocupa el ancho del viewport */
+  width: 100vw;
+  /* “escapa” del contenedor centrado */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* evita barra horizontal por el truco del 100vw */
+html, body { overflow-x: hidden; }
+
+
+.logo {
+  margin-top: 60px; 
+}
+
+.topbar-profesor {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.gcalendario,
+.gtareas {
+  background-color: #2d3436;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.gcalendario:hover,
+.gtareas:hover {
+  background-color: #444;
+}
+
+/* Botón activo (naranja) */
+.gcalendario.active,
+.gtareas.active {
+  background-color: #fa6400;
+}
